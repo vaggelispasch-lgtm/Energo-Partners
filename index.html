@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ENERGO PARTNERS — Τεχνικό γραφείο στη Ρόδο. Άδειες, πιστοποιητικά, μελέτες, αποτυπώσεις και τεχνικές εργασίες.">
+  <meta name="theme-color" content="#07152b">
+  <title>ENERGO PARTNERS | Τεχνικό Γραφείο Ρόδος</title>
+  <style>
+    :root{--navy:#07152b;--navy2:#0d2342;--gold:#e9b94f;--gold2:#ffd778;--white:#f7f8fb;--muted:#c5cfdd;--line:rgba(233,185,79,.35)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--navy);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+    .top{background:#040d1b;border-bottom:1px solid #263a56;font-size:.88rem;color:#e5eaf2}
+    .top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:9px 0}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,21,43,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:82px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:2px;line-height:1.05}
+    .brand-mark{width:48px;height:48px;border:2px solid var(--gold);clip-path:polygon(50% 0,100% 100%,0 100%);display:grid;place-items:center;color:var(--gold);font-size:1.35rem}
+    .brand span{display:block;color:var(--gold);font-size:.83em;letter-spacing:4px;margin-top:5px}
+    .links{display:flex;align-items:center;gap:26px;font-weight:700;font-size:.94rem}.links a:hover{color:var(--gold)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;border-radius:30px;background:var(--gold);color:#101827;font-weight:800;border:1px solid var(--gold);transition:.2s}
+    .btn:hover{background:var(--gold2);transform:translateY(-2px)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 12px;font-size:1.2rem}
+    .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 78% 45%,#29496c 0,#102847 34%,#07152b 72%)}
+    .hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.2;background-image:linear-gradient(30deg,transparent 49.7%,#9bb2cb 50%,transparent 50.3%),linear-gradient(150deg,transparent 49.7%,#9bb2cb 50%,transparent 50.3%);background-size:120px 120px}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;min-height:490px;padding:54px 0}
+    .eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.82rem}
+    h1{font-size:clamp(2.5rem,5vw,4.7rem);line-height:1.02;margin:14px 0 18px;letter-spacing:-1.5px}
+    h1 span{color:var(--gold)}.lead{font-size:1.18rem;color:#dbe3ee;max-width:530px}
+    .actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:28px}
+    .ghost{border:1px solid var(--gold);color:var(--gold);padding:11px 18px;border-radius:28px;font-weight:700}
+    .hero-art{min-height:340px;position:relative;display:grid;place-items:center}
+    .blueprint{position:absolute;width:100%;height:100%;opacity:.35}
+    .building{width:min(560px,100%);filter:drop-shadow(0 22px 22px rgba(0,0,0,.4))}
+    section{padding:68px 0}.section-title{text-align:center;margin:0 0 34px;font-size:clamp(1.8rem,3vw,2.5rem)}
+    .section-title:after{content:"";display:block;width:75px;height:3px;background:var(--gold);margin:13px auto 0}
+    .services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .service{background:linear-gradient(145deg,#102847,#0a1a31);border:1px solid #315071;border-radius:15px;padding:23px 18px;min-height:165px;transition:.2s}
+    .service:hover{transform:translateY(-5px);border-color:var(--gold)}
+    .ico{font-size:2rem;color:var(--gold);margin-bottom:12px}.service h3{font-size:1rem;margin:0}
+    .about{background:linear-gradient(100deg,#0b1c34,#102746);border-top:1px solid #203957;border-bottom:1px solid #203957}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about h2{font-size:2.2rem;margin:0 0 16px}.about p{color:var(--muted)}
+    .about-art{border:1px solid var(--line);border-radius:18px;padding:20px;background:#0a1a30}
+    .stats{display:flex;gap:25px;flex-wrap:wrap;margin-top:22px}.stat strong{display:block;color:var(--gold);font-size:1.3rem}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .project{border-radius:14px;overflow:hidden;border:1px solid #315071;background:#102541}
+    .project-visual{height:170px;display:grid;place-items:center;background:linear-gradient(135deg,#18395c,#73879b);color:white;font-size:3rem}
+    .project:nth-child(2) .project-visual{background:linear-gradient(135deg,#344c52,#a58d69)}
+    .project:nth-child(3) .project-visual{background:linear-gradient(135deg,#17466a,#8ca9b9)}
+    .project p{padding:0 17px 14px;color:var(--muted);font-size:.9rem}.project h3{padding:0 17px;margin:15px 0 0}
+    .cta{padding:36px 0;background:linear-gradient(90deg,#0d2342,#142f50);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+    .cta-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.cta h2{margin:0;font-size:1.7rem}.cta p{margin:4px 0 0;color:var(--muted)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .contact-card{background:#0d2340;border:1px solid #315071;border-radius:15px;padding:25px}
+    .contact-card h3{margin-top:0}.contact-line{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1);color:var(--muted)}
+    form{display:grid;gap:12px}input,textarea{width:100%;padding:13px;border-radius:8px;border:1px solid #46617f;background:#07172c;color:white;font:inherit}textarea{min-height:115px;resize:vertical}
+    footer{background:#040d1b;padding:28px 0;color:#aeb9c8;font-size:.9rem}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:850px){.links{display:none;position:absolute;top:82px;left:0;right:0;background:#07152b;padding:20px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero-grid{grid-template-columns:1fr;padding:55px 0 25px}.hero-art{min-height:240px}.services{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.projects{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.top .wrap{font-size:.78rem}.services{grid-template-columns:1fr 1fr;gap:10px}.service{padding:16px 12px;min-height:145px}.projects,.contact-grid{grid-template-columns:1fr}.cta-inner{align-items:flex-start;flex-direction:column}.hero-art{min-height:190px}section{padding:52px 0}}
+  </style>
+</head>
+<body>
+  <div class="top"><div class="wrap"><span>⌖ Ρόδος, Δωδεκάνησα</span><span>ENERGO PARTNERS · Τεχνικό Γραφείο</span></div></div>
+  <header><div class="wrap"><nav>
+    <a class="brand" href="#home"><div class="brand-mark">E</div><div>ENERGO<span>PARTNERS</span><small style="display:block;font-size:.55rem;letter-spacing:3px;font-weight:400;margin-top:5px">ΤΕΧΝΙΚΟ ΓΡΑΦΕΙΟ</small></div></a>
+    <button class="menu" aria-label="Άνοιγμα μενού" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <div class="links"><a href="#home">Αρχική</a><a href="#services">Υπηρεσίες</a><a href="#about">Σχετικά με εμάς</a><a href="#projects">Έργα</a><a href="#contact">Επικοινωνία</a></div>
+    <a class="btn nav-cta" href="#contact">Ζητήστε πληροφορίες →</a>
+  </nav></div></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Συνέπεια · Τεχνογνωσία · Εμπειρία</div><h1>ENERGO <span>PARTNERS</span></h1>
+        <p class="lead">Το τεχνικό γραφείο σας στη Ρόδο. Δίπλα σας σε κάθε τεχνική ανάγκη, από τη μελέτη έως την υλοποίηση.</p>
+        <div class="actions"><a class="btn" href="#contact">Επικοινωνήστε μαζί μας →</a><a class="ghost" href="#services">Δείτε τις υπηρεσίες</a></div>
+      </div>
+      <div class="hero-art" aria-label="Αρχιτεκτονικό σχέδιο κτιρίου">
+        <svg class="blueprint" viewBox="0 0 600 400" fill="none" stroke="#b6c8d8" stroke-width="1">
+          <path d="M40 320L300 40 560 320M100 320V190L300 80 500 190V320M160 320V220L300 145 440 220V320M220 320V250L300 205 380 250V320M40 340H560M80 360H520"/>
+          <path d="M300 40V320M100 190H500M160 220H440M220 250H380" stroke-dasharray="5 6"/>
+          <path d="M70 150L300 20 530 150" stroke="#e9b94f"/>
+        </svg>
+        <svg class="building" viewBox="0 0 620 390" role="img" aria-label="Εικονογράφηση σύγχρονης κατοικίας">
+          <defs><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#b9d1df"/><stop offset="1" stop-color="#234969"/></linearGradient><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f0e9d8"/><stop offset="1" stop-color="#9ca9b2"/></linearGradient></defs>
+          <path d="M35 325L300 175 590 325" fill="#152e48" stroke="#e9b94f" stroke-width="3"/>
+          <path d="M105 325V165L310 55 515 165V325Z" fill="url(#wall)" stroke="#fff" stroke-width="3"/>
+          <path d="M105 165L310 55 515 165L310 185Z" fill="#d9e0e1" stroke="#fff" stroke-width="3"/>
+          <path d="M145 181L300 99V300H145Z" fill="url(#glass)" stroke="#203c57" stroke-width="5"/>
+          <path d="M320 190L475 180V300H320Z" fill="url(#glass)" stroke="#203c57" stroke-width="5"/>
+          <path d="M145 240H300M220 140V300M320 245H475M398 185V300" stroke="#dbe8ed" stroke-width="5"/>
+          <path d="M90 325H535" stroke="#e9b94f" stroke-width="5"/>
+          <path d="M70 325L70 285M550 325V285" stroke="#e9b94f" stroke-width="4"/>
+          <path d="M40 340H585" stroke="#d6e0e8" stroke-width="2"/>
+          <circle cx="80" cy="275" r="20" fill="#476b61"/><circle cx="80" cy="250" r="24" fill="#557a67"/><path d="M80 275V325" stroke="#b88d55" stroke-width="6"/>
+          <circle cx="540" cy="270" r="23" fill="#476b61"/><circle cx="540" cy="244" r="26" fill="#557a67"/><path d="M540 270V325" stroke="#b88d55" stroke-width="6"/>
+        </svg>
+      </div>
+    </div></section>
+    <section id="services"><div class="wrap"><h2 class="section-title">Οι υπηρεσίες μας</h2><div class="services">
+      <article class="service"><div class="ico">▤</div><h3>Έκδοση αδειών και πιστοποιητικών</h3></article>
+      <article class="service"><div class="ico">⌖</div><h3>Μελέτες και αποτυπώσεις</h3></article>
+      <article class="service"><div class="ico">⌂</div><h3>Ηλεκτρονική Ταυτότητα Κτιρίου</h3></article>
+      <article class="service"><div class="ico">☑</div><h3>Ρύθμιση αυθαίρετων κατασκευών</h3></article>
+      <article class="service"><div class="ico">⚒</div><h3>Κατασκευαστικές εργασίες</h3></article>
+      <article class="service"><div class="ico">⌕</div><h3>Αυτοψίες / Πραγματογνωμοσύνες</h3></article>
+      <article class="service"><div class="ico">♧</div><h3>Εργασίες πρασίνου</h3></article>
+    </div></div></section>
+    <section class="about" id="about"><div class="wrap about-grid">
+      <div><div class="eyebrow">ENERGO PARTNERS · ΡΟΔΟΣ</div><h2>Σχετικά με εμάς</h2><p>Το ENERGO PARTNERS είναι τεχνικό γραφείο με έδρα τη Ρόδο, με αντικείμενο την παροχή τεχνικών υπηρεσιών για ιδιώτες και επαγγελματίες.</p><p>Στόχος μας είναι η υπεύθυνη εξυπηρέτηση, η σαφής ενημέρωση και η προσεκτική αντιμετώπιση κάθε έργου.</p><a class="ghost" href="#contact">Μιλήστε μαζί μας →</a></div>
+      <div class="about-art"><svg viewBox="0 0 500 260" width="100%" fill="none" stroke="#e9b94f" stroke-width="2"><path d="M25 220L95 140 145 175 220 65 280 120 355 40 470 220Z"/><path d="M25 235H475M95 140V220M145 175V220M220 65V220M280 120V220M355 40V220M405 115V220" stroke-dasharray="4 5"/><path d="M60 220V185H115V220M190 220V145H250V220M320 220V150H390V220" /></svg><p style="text-align:center;margin:0;color:#c5cfdd">Τεχνική σκέψη. Πρακτικές λύσεις.</p></div>
+    </div></section>
+    <section id="projects"><div class="wrap"><h2 class="section-title">Ενδεικτικές κατηγορίες έργων</h2><div class="projects">
+      <article class="project"><div class="project-visual">⌂</div><h3>Κτίρια &amp; κατοικίες</h3><p>Μελέτη, τεχνική υποστήριξη και εργασίες σε ακίνητα.</p></article>
+      <article class="project"><div class="project-visual">▧</div><h3>Αποτυπώσεις &amp; μελέτες</h3><p>Τεχνική τεκμηρίωση και σχεδιαστική υποστήριξη.</p></article>
+      <article class="project"><div class="project-visual">♧</div><h3>Εξωτερικοί χώροι</h3><p>Εργασίες πρασίνου και διαμόρφωση χώρων.</p></article>
+    </div><p style="color:#aebdce;text-align:center;font-size:.88rem;margin-top:18px">Οι παραπάνω είναι ενδεικτικές κατηγορίες παρουσίασης, όχι δημοσιευμένα έργα της εταιρείας.</p></div></section>
+    <div class="cta"><div class="wrap cta-inner"><div><h2>Ας συζητήσουμε το έργο σας.</h2><p>Επικοινωνήστε με την ENERGO PARTNERS στη Ρόδο.</p></div><a class="btn" href="#contact">Επικοινωνία →</a></div></div>
+    <section id="contact"><div class="wrap"><h2 class="section-title">Επικοινωνία</h2><div class="contact-grid">
+      <div class="contact-card"><h3>ENERGO PARTNERS</h3><div class="contact-line">⌖ Ρόδος, Δωδεκάνησα</div><div class="contact-line">☎ Τηλέφωνο: προσθέστε το επίσημο τηλέφωνο</div><div class="contact-line">✉ Email: προσθέστε το επίσημο email</div><p style="color:#aebdce;font-size:.9rem">Τα στοιχεία επικοινωνίας θα συμπληρωθούν με τα επιβεβαιωμένα στοιχεία της εταιρείας.</p></div>
+      <div class="contact-card"><h3>Στείλτε μας μήνυμα</h3><form onsubmit="event.preventDefault();alert('Αυτή είναι δοκιμαστική φόρμα. Για αποστολή μηνυμάτων χρειάζεται να συνδεθεί με πραγματικό email ή υπηρεσία φόρμας.');"><input aria-label="Ονοματεπώνυμο" placeholder="Ονοματεπώνυμο" required><input type="email" aria-label="Email" placeholder="Email" required><textarea aria-label="Μήνυμα" placeholder="Πώς μπορούμε να σας βοηθήσουμε;" required></textarea><button class="btn" type="submit">Αποστολή μηνύματος →</button></form></div>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 ENERGO PARTNERS · Τεχνικό Γραφείο Ρόδος</span><span>Με συνέπεια και τεχνογνωσία.</span></div></footer>
+  <script>document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+</body></html>
